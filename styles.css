@@ -1,0 +1,49 @@
+/* Reset стилів (як у задачі) */
+* {
+    margin: 0;
+    padding: 0;
+    border: none;
+}
+
+/* Загальні стилі */
+body {
+    height: 100vh; /* займає весь висоту вікна */
+    font-family: Arial, sans-serif;
+}
+
+/* Header */
+.header {
+    height: 30vh;
+    background-color: lightblue;
+    display: flex;
+    align-items: center;       /* вертикально по центру */
+    justify-content: flex-start; /* горизонтально зліва */
+    padding-left: 20px;        /* щоб текст не приліпав до краю */
+}
+
+/* Main */
+.main {
+    height: 40vh;
+    background-color: lightgreen;
+    display: flex;
+    align-items: center;       /* вертикально по центру */
+    justify-content: center;   /* горизонтально по центру */
+}
+
+/* Footer */
+.footer {
+    height: 30vh;
+    background-color: lightcoral;
+    display: flex;
+    align-items: center;       /* вертикально по центру */
+    justify-content: flex-end; /* горизонтально праворуч */
+    padding-right: 20px;       /* відступ від правого краю */
+}
+
+/* Клас тексту */
+.text {
+    font-size: 24px;    /* обов'язково: розмір */
+    color: white;       /* обов'язково: колір */
+    font-weight: bold;
+}
+
